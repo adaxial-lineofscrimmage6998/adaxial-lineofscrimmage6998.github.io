@@ -1,7 +1,0 @@
-Website updates v3 — cumulative package
-
-Upload all included files to the repository root, preserving folder structure. Includes earlier Tools, homepage, YouTube, icons and press improvements.
-
-Community: 16 unique short research summaries based on individual profiles; 12 supplied photographs matched by filename; existing relationship labels preserved; Tim Wright and Richard Walker profile links updated. Source links are recorded in docs/community-profile-sources.md.
-
-Verified: all 16 portraits exist and decode, all 16 summaries are unique and under 30 words, generic descriptions removed, relationship labels retained, git diff --check clean. Not published to GitHub; browser rendering has not been tested.
