@@ -50,12 +50,6 @@ Combines satellite radar, drone photogrammetry and field measurements to investi
 
 Source: [Prof. Thomas Walter](https://www.gfz.de/staff/thomas.walter)
 
-## Prof. Richard Walker
-
-Studies active faults and past earthquakes through landscape analysis, satellite observations and field geology, particularly across Central Asia and the Caucasus.
-
-Source: [Prof. Richard Walker](https://www.environmental-research.ox.ac.uk/people/richard-walker)
-
 ## Prof. IJ Hamling
 
 Uses InSAR and geodetic modelling to investigate tectonic and volcanic deformation, including the complex multi-fault rupture of New Zealand’s Kaikōura earthquake.
